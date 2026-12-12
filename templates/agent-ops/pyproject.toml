@@ -1,0 +1,11 @@
+[project]
+name = "agent-ops"
+version = "0.1.0"
+description = "Watches your agents' LangSmith traces and tells you about new failures, cost spikes and score drops."
+requires-python = ">=3.11"
+dependencies = [
+    "managed-deepagents==0.11.0",
+]
+
+[tool.mda]
+python-version = "3.14"

@@ -1,0 +1,11 @@
+[project]
+name = "sales-agent"
+version = "0.1.0"
+description = "Briefs you before calls, drafts the follow-up after, reviews your pipeline and coaches your calls."
+requires-python = ">=3.11"
+dependencies = [
+    "managed-deepagents==0.11.0",
+]
+
+[tool.mda]
+python-version = "3.14"
