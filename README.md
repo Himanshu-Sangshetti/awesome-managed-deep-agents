@@ -2,7 +2,7 @@
 
 Three standalone agents for [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Pick one, paste in a real task, and try it locally before connecting any apps.
 
-[Browse the interactive template directory](https://managed-agent-templates.moonlitgrid.workers.dev/)
+[Browse the interactive template directory](https://ls-agents.pages.dev/)
 
 | Agent | Built-in skills | Download |
 | --- | --- | --- |
