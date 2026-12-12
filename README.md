@@ -1,8 +1,12 @@
-# Templates for LangSmith Managed Agents
+# Community Templates for LangSmith Managed Agents
 
-Three standalone agents for [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Pick one, paste in a real task, and try it locally before connecting any apps.
+An open-source directory of agent templates for [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Pick a template, try it locally with your own data, or contribute one for a task your team does often.
 
-[Browse the interactive template directory](https://ls-agents.pages.dev/)
+[Browse the directory](https://ls-agents.pages.dev/) · [Contribute a template](CONTRIBUTING.md)
+
+## Available templates
+
+Each template is a complete project with its own instructions, skills, and setup guide. You can run it independently before connecting any apps.
 
 | Agent | Built-in skills | Download |
 | --- | --- | --- |
