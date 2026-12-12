@@ -1,6 +1,8 @@
-# Managed Deep Agents Templates
+# Templates for LangSmith Managed Agents
 
-Three standalone agents for [LangChain Managed Deep Agents](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview). Pick one, paste in a real task, and try it locally before connecting any apps.
+Three standalone agents for [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Pick one, paste in a real task, and try it locally before connecting any apps.
+
+[Browse the interactive template directory](https://managed-agent-templates.moonlitgrid.workers.dev/)
 
 | Agent | Built-in skills | Download |
 | --- | --- | --- |
@@ -45,7 +47,7 @@ Each folder in [templates](templates) contains a complete project. The agent rea
 - **Change the job.** Edit the instructions and skills in your copy. Run `uv run mda build` in that folder to check the project.
 - **Connect apps.** Set `TOOLS_MCP_URL` to a [LangSmith Tool Gateway](https://docs.langchain.com/langsmith/tool-gateway) kit URL. Give the agent read access only to the sources it needs. The skills instruct the agent to draft changes for review. Your connected tools determine its actual permissions.
 - **Run on a schedule.** Ask the agent for a recurring task, specify your timezone, and confirm the schedule. A recurring job needs access to fresh data. User preferences and schedule settings live in per-user memory.
-- **Use Slack.** Each template includes a Slack channel definition. Review [LangChain’s deployment requirements](https://docs.langchain.com/langsmith/python/managed-deep-agents-quickstart) before running `uv run mda deploy` from the chosen agent’s folder. Deployment creates hosted resources and requires the appropriate workspace permissions.
+- **Use Slack.** Each template includes a Slack channel definition. Review [LangChain’s deployment requirements](https://docs.langchain.com/langsmith/python/managed-agents-quickstart) before running `uv run mda deploy` from the chosen agent’s folder. Deployment creates hosted resources and requires the appropriate workspace permissions.
 
 ## Contribute
 

@@ -1,8 +1,8 @@
 # Chief of Staff
 
-A Managed Deep Agent. `agent.py` defines it, `instructions.md` is its prompt, each job is
+A LangSmith Managed Agent. `agent.py` defines it, `instructions.md` is its prompt, each job is
 a playbook in `skills/`, and keys go in `.env`.
-Docs: https://docs.langchain.com/langsmith/python/managed-deep-agents-quickstart
+Docs: https://docs.langchain.com/langsmith/python/managed-agents-quickstart
 
 - `uv sync`, then `mda dev` runs it locally with LangSmith Studio.
 - Don't run `mda deploy` unless the person asks: it changes hosted infrastructure.

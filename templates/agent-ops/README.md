@@ -2,7 +2,7 @@
 
 Watches your agents' LangSmith traces and tells you about new failures, cost spikes and score drops.
 
-A ready-to-deploy [Managed Deep Agents](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview) template.
+A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview) template.
 
 ## Built-in skills
 - [Agent Health](skills/agent-health/SKILL.md): New failures, cost spikes and score drops in your agents' LangSmith traces.
@@ -26,4 +26,4 @@ Put your Anthropic API key in the local `.env` file. Leave `TOOLS_MCP_URL` empty
 
 Edit `instructions.md` for the agent’s role and `skills/` for individual tasks. Each repeatable skill is called a playbook. The shared [scheduling skill](skills/playbooks/SKILL.md) explains how to start or stop a recurring job.
 
-To connect apps, configure a read-only [LangSmith Tool Gateway](https://docs.langchain.com/langsmith/tool-gateway) kit and set `TOOLS_MCP_URL`. For Slack, review the [deployment requirements](https://docs.langchain.com/langsmith/python/managed-deep-agents-quickstart) before running `uv run mda deploy`. Deployment creates hosted resources.
+To connect apps, configure a read-only [LangSmith Tool Gateway](https://docs.langchain.com/langsmith/tool-gateway) kit and set `TOOLS_MCP_URL`. For Slack, review the [deployment requirements](https://docs.langchain.com/langsmith/python/managed-agents-quickstart) before running `uv run mda deploy`. Deployment creates hosted resources.
