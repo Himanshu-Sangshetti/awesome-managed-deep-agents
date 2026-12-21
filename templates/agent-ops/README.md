@@ -12,7 +12,7 @@ A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmit
 Add these skills to Claude Code, Codex, OpenCode, Gemini CLI or Cursor (needs Node.js 22 or newer):
 
 ```bash
-npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/agent-ops
+npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/agent-ops
 ```
 
 Then ask, for example: "Check my agents' LangSmith traces for new failures this week."

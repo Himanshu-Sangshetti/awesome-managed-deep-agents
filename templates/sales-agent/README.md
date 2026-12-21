@@ -15,7 +15,7 @@ A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmit
 Add these skills to Claude Code, Codex, OpenCode, Gemini CLI or Cursor (needs Node.js 22 or newer):
 
 ```bash
-npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/sales-agent
+npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/sales-agent
 ```
 
 Then ask, for example: "Prep me for a sales call with Linear tomorrow."

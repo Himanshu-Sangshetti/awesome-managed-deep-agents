@@ -1,46 +1,87 @@
-# Awesome Managed Deep Agents
+<a href="https://ls-agents.pages.dev/">
+  <img src=".github/assets/hero.webp" alt="Awesome Managed Deep Agents: agent templates for LangSmith, shown as three glass app icons, Sales Agent, Chief of Staff and Agent Ops, over dark purple liquid metal." width="100%">
+</a>
 
-An open-source directory of agent templates for [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Pick a template, try it locally with your own data, or contribute one for a task your team does often.
+<h3 align="center">Open-source agent templates for LangSmith Managed Agents.</h3>
 
-[Browse the directory](https://ls-agents.pages.dev/) · [Contribute a template](CONTRIBUTING.md)
+<p align="center">
+  Add one to Claude Code, Codex, OpenCode, Gemini CLI or Cursor with one line.<br>
+  When you want it running on a schedule or in Slack, deploy the same template to <a href="https://docs.langchain.com/langsmith/python/managed-agents-overview">LangSmith Managed Agents</a>.
+</p>
 
-## Use the skills in your coding agent
+<p align="center">
+  <a href="https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/stargazers"><img src="https://img.shields.io/github/stars/Himanshu-Sangshetti/awesome-managed-deep-agents?style=flat&color=8b7cf6&labelColor=100e20" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b9b4d6?labelColor=100e20" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/works_with-Claude_Code_·_Codex_·_OpenCode_·_Gemini_CLI_·_Cursor-8b7cf6?labelColor=100e20" alt="Works with Claude Code, Codex, OpenCode, Gemini CLI and Cursor">
+</p>
 
-Pick a template and add its skills to Claude Code, Codex, OpenCode, Gemini CLI, Cursor or another coding agent with one line. It needs Node.js 22 or newer.
+<p align="center">
+  <a href="https://ls-agents.pages.dev/"><b>Website</b></a> ·
+  <a href="#templates"><b>Templates</b></a> ·
+  <a href="#run-it-on-langsmith"><b>Run it on LangSmith</b></a> ·
+  <a href="CONTRIBUTING.md"><b>Contribute</b></a>
+</p>
 
-**Sales Agent**
+## Templates
+
+Pick a template and paste its line into a terminal. It needs Node.js 22 or newer. Then ask your agent for something, and it picks the right skill and answers in the chat.
+
+<table>
+<tr>
+<td width="96" align="center"><a href="templates/sales-agent"><img src=".github/assets/icon-sales-agent.png" alt="Sales Agent icon" width="72"></a></td>
+<td>
+
+**[Sales Agent](templates/sales-agent)**<br>
+Prepare an account brief, draft a follow-up, review your pipeline, or get coaching on a call.
 
 ```bash
-npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/sales-agent
+npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/sales-agent
 ```
 
-**Chief of Staff**
+Try: *"Prep me for a sales call with Linear tomorrow."* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/sales-agent.zip)
+
+</td>
+</tr>
+<tr>
+<td width="96" align="center"><a href="templates/chief-of-staff"><img src=".github/assets/icon-chief-of-staff.png" alt="Chief of Staff icon" width="72"></a></td>
+<td>
+
+**[Chief of Staff](templates/chief-of-staff)**<br>
+Triage your inbox, catch unanswered commitments, and decide which events are worth your time.
 
 ```bash
-npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/chief-of-staff
+npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/chief-of-staff
 ```
 
-**Agent Ops**
+Try: *"What did I promise people this week and not do yet?"* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/chief-of-staff.zip)
+
+</td>
+</tr>
+<tr>
+<td width="96" align="center"><a href="templates/agent-ops"><img src=".github/assets/icon-agent-ops.png" alt="Agent Ops icon" width="72"></a></td>
+<td>
+
+**[Agent Ops](templates/agent-ops)**<br>
+Spot changes in failures, latency, cost, and feedback across LangSmith runs.
 
 ```bash
-npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/agent-ops
+npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/agent-ops
 ```
+
+Try: *"Check my agents' LangSmith traces for new failures this week."* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/agent-ops.zip)
+
+</td>
+</tr>
+</table>
 
 Or add every skill at once: `npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents`
 
-Then ask your agent, for example: "Prep me for a sales call with Linear tomorrow." It picks the right skill and answers in the chat. To run the same skills on a schedule or in Slack, use the templates below on LangSmith Managed Agents.
+## Run it on LangSmith
 
-## Available templates
+Each template is also a complete [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview) project with its own instructions, skills and setup guide. Run it locally first, then deploy it to work on a schedule or in Slack.
 
-Each template is a complete project with its own instructions, skills, and setup guide. You can run it independently before connecting any apps.
-
-| Agent | Built-in skills | Download |
-| --- | --- | --- |
-| [Sales Agent](templates/sales-agent) | Prepare an account brief, draft a follow-up, review your pipeline, or get coaching on a call. | [Sales Agent ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/sales-agent.zip) |
-| [Chief of Staff](templates/chief-of-staff) | Triage your inbox, catch unanswered commitments, and decide which events are worth your time. | [Chief of Staff ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/chief-of-staff.zip) |
-| [Agent Ops](templates/agent-ops) | Spot changes in failures, latency, cost, and feedback across LangSmith runs. | [Agent Ops ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/agent-ops.zip) |
-
-## Try Sales Agent
+<details>
+<summary><b>Try the Sales Agent locally</b></summary>
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/). The default model uses an Anthropic API key. Model calls can incur charges.
 
@@ -70,7 +111,9 @@ Try this in a new conversation.
 
 Look for a draft, the next steps and suggested CRM edits. You decide what to send or update.
 
-## Make it yours
+</details>
+
+### Make it yours
 
 Each folder in [templates](templates) contains a complete project. The agent reads its role from `instructions.md` and the steps for each task from `skills/<name>/SKILL.md`. We call these repeatable skills **playbooks**. For example, [Call Follow-up](templates/sales-agent/skills/call-follow-up/SKILL.md) describes how to turn meeting notes into a draft without inventing commitments.
 
