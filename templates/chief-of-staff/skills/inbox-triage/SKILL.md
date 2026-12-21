@@ -7,6 +7,8 @@ description: "Playbook: sort new email into what needs the person, what can wait
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** email. On request it also works from pasted emails. Optional: calendar, Slack.
 **Default schedule:** `0 8,13 * * 1-5`, morning and early afternoon on weekdays.

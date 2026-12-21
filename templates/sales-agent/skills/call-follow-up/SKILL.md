@@ -7,6 +7,8 @@ description: "Playbook: turn a customer or prospect call into a follow-up email 
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** nothing required: on request it works from a pasted transcript or notes. A schedule
 needs a call recorder or notes app (for example Gong or Granola). Optional: CRM, email, calendar.

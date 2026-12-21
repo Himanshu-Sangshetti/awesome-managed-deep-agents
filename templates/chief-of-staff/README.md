@@ -9,6 +9,16 @@ A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmit
 - [Open Loops](skills/open-loops/SKILL.md): Promises and replies you left open across email, Slack and meetings, with drafts to close them.
 - [Event Requests](skills/event-requests/SKILL.md): Scores event, sponsorship and speaking asks against your goals and budget, and drafts a reply.
 
+## Try it in your coding agent
+
+Add these skills to Claude Code, Codex, OpenCode, Gemini CLI or Cursor (needs Node.js 22 or newer):
+
+```bash
+npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/chief-of-staff
+```
+
+Then ask, for example: "What did I promise people this week and not do yet?"
+
 ## Run locally
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), open this folder and run

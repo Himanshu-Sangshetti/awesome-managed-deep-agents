@@ -7,6 +7,8 @@ description: "Playbook: score a sales or customer call against how the person wa
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** nothing required: on request it works from a pasted transcript. A schedule needs a call
 recorder (for example Gong). Optional: CRM, the team's call guide in docs.

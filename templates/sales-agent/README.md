@@ -10,6 +10,16 @@ A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmit
 - [Pipeline Review](skills/pipeline-review/SKILL.md): Weekly: deals that moved, stalled or slipped, missing fields, forecast risk.
 - [Call Coach](skills/call-coach/SKILL.md): Scores a call and gives two or three fixes for next time, each with a line to use.
 
+## Try it in your coding agent
+
+Add these skills to Claude Code, Codex, OpenCode, Gemini CLI or Cursor (needs Node.js 22 or newer):
+
+```bash
+npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/sales-agent
+```
+
+Then ask, for example: "Prep me for a sales call with Linear tomorrow."
+
 ## Run locally
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), open this folder and run

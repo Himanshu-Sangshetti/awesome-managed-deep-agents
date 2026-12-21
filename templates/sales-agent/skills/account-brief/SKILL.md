@@ -7,6 +7,8 @@ description: "Playbook: a one-page brief on a company before a sales call, renew
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** nothing required: on request it works from the company name, the public web and notes
 they paste. A schedule needs a calendar. Optional: CRM, email, Slack, call notes.

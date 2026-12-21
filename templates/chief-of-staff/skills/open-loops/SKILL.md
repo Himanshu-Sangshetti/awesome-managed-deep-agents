@@ -7,6 +7,8 @@ description: "Playbook: find promises, follow-ups and questions the person left 
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** email or Slack. On request it also works from pasted threads or meeting notes.
 Optional: calendar, meeting notes, Linear or another task tool, CRM.

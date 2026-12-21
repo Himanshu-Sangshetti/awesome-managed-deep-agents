@@ -7,6 +7,8 @@ description: "Playbook: score incoming event, sponsorship, speaking and partners
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** nothing required: on request it works from pasted requests. A schedule needs email or
 the Slack channel the asks arrive in. Optional: calendar, a budget sheet.

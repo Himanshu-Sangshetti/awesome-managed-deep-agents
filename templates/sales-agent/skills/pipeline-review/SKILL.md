@@ -7,6 +7,8 @@ description: "Playbook: a weekly look at someone's sales pipeline: deals that mo
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** nothing required: on request it works from a pasted or uploaded CRM export. A schedule
 needs the CRM (for example Salesforce or HubSpot). Optional: call notes, email.

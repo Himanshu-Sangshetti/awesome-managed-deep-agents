@@ -7,6 +7,16 @@ A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmit
 ## Built-in skills
 - [Agent Health](skills/agent-health/SKILL.md): New failures, cost spikes and score drops in your agents' LangSmith traces.
 
+## Try it in your coding agent
+
+Add these skills to Claude Code, Codex, OpenCode, Gemini CLI or Cursor (needs Node.js 22 or newer):
+
+```bash
+npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/agent-ops
+```
+
+Then ask, for example: "Check my agents' LangSmith traces for new failures this week."
+
 ## Run locally
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), open this folder and run

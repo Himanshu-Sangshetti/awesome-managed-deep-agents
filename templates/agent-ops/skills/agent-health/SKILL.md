@@ -7,6 +7,8 @@ description: "Playbook: how someone's agents did since the last check: new kinds
 
 Follow the playbooks skill to offer, adopt, change or stop this on a schedule.
 Run it once on request without adopting anything.
+Without the playbooks skill (in Claude Code, Codex or another coding agent), run it once and answer
+in the chat: no schedule, DM or saved state.
 
 **Needs:** LangSmith. On request it also works from pasted runs or an exported trace list.
 Optional: GitHub, Linear.

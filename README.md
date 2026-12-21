@@ -4,6 +4,32 @@ An open-source directory of agent templates for [LangSmith Managed Agents](https
 
 [Browse the directory](https://ls-agents.pages.dev/) · [Contribute a template](CONTRIBUTING.md)
 
+## Use the skills in your coding agent
+
+Pick a template and add its skills to Claude Code, Codex, OpenCode, Gemini CLI, Cursor or another coding agent with one line. It needs Node.js 22 or newer.
+
+**Sales Agent**
+
+```bash
+npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/sales-agent
+```
+
+**Chief of Staff**
+
+```bash
+npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/chief-of-staff
+```
+
+**Agent Ops**
+
+```bash
+npx skills add https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/tree/main/templates/agent-ops
+```
+
+Or add every skill at once: `npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents`
+
+Then ask your agent, for example: "Prep me for a sales call with Linear tomorrow." It picks the right skill and answers in the chat. To run the same skills on a schedule or in Slack, use the templates below on LangSmith Managed Agents.
+
 ## Available templates
 
 Each template is a complete project with its own instructions, skills, and setup guide. You can run it independently before connecting any apps.

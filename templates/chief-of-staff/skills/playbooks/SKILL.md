@@ -1,6 +1,8 @@
 ---
 name: playbooks
 description: "How to run, schedule, change or stop a playbook (a skill whose description starts with \"Playbook:\"), with each person's own settings. Use when someone wants a job done on repeat, asks what you can do, or wants to change or stop a schedule."
+metadata:
+  internal: true
 ---
 
 # Playbooks
