@@ -26,12 +26,8 @@
 
 Pick a template and paste its line into a terminal. It needs Node.js 22 or newer. Then ask your agent for something, and it picks the right skill and answers in the chat.
 
-<table>
-<tr>
-<td width="96" align="center"><a href="templates/sales-agent"><img src=".github/assets/icon-sales-agent.png" alt="Sales Agent icon" width="72"></a></td>
-<td>
+### <img src=".github/assets/icon-sales-agent.png" alt="" width="36" height="36" valign="middle">&nbsp; [Sales Agent](templates/sales-agent)
 
-**[Sales Agent](templates/sales-agent)**<br>
 Prepare an account brief, draft a follow-up, review your pipeline, or get coaching on a call.
 
 ```bash
@@ -40,13 +36,8 @@ npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/sales-a
 
 Try: *"Prep me for a sales call with Linear tomorrow."* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/sales-agent.zip)
 
-</td>
-</tr>
-<tr>
-<td width="96" align="center"><a href="templates/chief-of-staff"><img src=".github/assets/icon-chief-of-staff.png" alt="Chief of Staff icon" width="72"></a></td>
-<td>
+### <img src=".github/assets/icon-chief-of-staff.png" alt="" width="36" height="36" valign="middle">&nbsp; [Chief of Staff](templates/chief-of-staff)
 
-**[Chief of Staff](templates/chief-of-staff)**<br>
 Triage your inbox, catch unanswered commitments, and decide which events are worth your time.
 
 ```bash
@@ -55,13 +46,8 @@ npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/chief-o
 
 Try: *"What did I promise people this week and not do yet?"* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/chief-of-staff.zip)
 
-</td>
-</tr>
-<tr>
-<td width="96" align="center"><a href="templates/agent-ops"><img src=".github/assets/icon-agent-ops.png" alt="Agent Ops icon" width="72"></a></td>
-<td>
+### <img src=".github/assets/icon-agent-ops.png" alt="" width="36" height="36" valign="middle">&nbsp; [Agent Ops](templates/agent-ops)
 
-**[Agent Ops](templates/agent-ops)**<br>
 Spot changes in failures, latency, cost, and feedback across LangSmith runs.
 
 ```bash
@@ -69,10 +55,6 @@ npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/agent-o
 ```
 
 Try: *"Check my agents' LangSmith traces for new failures this week."* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/agent-ops.zip)
-
-</td>
-</tr>
-</table>
 
 Or add every skill at once: `npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents`
 
