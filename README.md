@@ -1,4 +1,4 @@
-# Community Templates for LangSmith Managed Agents
+# Awesome Managed Deep Agents
 
 An open-source directory of agent templates for [LangSmith Managed Agents](https://docs.langchain.com/langsmith/python/managed-agents-overview). Pick a template, try it locally with your own data, or contribute one for a task your team does often.
 
@@ -10,9 +10,9 @@ Each template is a complete project with its own instructions, skills, and setup
 
 | Agent | Built-in skills | Download |
 | --- | --- | --- |
-| [Sales Agent](templates/sales-agent) | Prepare an account brief, draft a follow-up, review your pipeline, or get coaching on a call. | [Sales Agent ZIP](https://github.com/Himanshu-Sangshetti/managed-deep-agents-templates/releases/latest/download/sales-agent.zip) |
-| [Chief of Staff](templates/chief-of-staff) | Triage your inbox, catch unanswered commitments, and decide which events are worth your time. | [Chief of Staff ZIP](https://github.com/Himanshu-Sangshetti/managed-deep-agents-templates/releases/latest/download/chief-of-staff.zip) |
-| [Agent Ops](templates/agent-ops) | Spot changes in failures, latency, cost, and feedback across LangSmith runs. | [Agent Ops ZIP](https://github.com/Himanshu-Sangshetti/managed-deep-agents-templates/releases/latest/download/agent-ops.zip) |
+| [Sales Agent](templates/sales-agent) | Prepare an account brief, draft a follow-up, review your pipeline, or get coaching on a call. | [Sales Agent ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/sales-agent.zip) |
+| [Chief of Staff](templates/chief-of-staff) | Triage your inbox, catch unanswered commitments, and decide which events are worth your time. | [Chief of Staff ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/chief-of-staff.zip) |
+| [Agent Ops](templates/agent-ops) | Spot changes in failures, latency, cost, and feedback across LangSmith runs. | [Agent Ops ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/agent-ops.zip) |
 
 ## Try Sales Agent
 
@@ -21,8 +21,8 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/). The defau
 Download and unzip one agent above, then open its folder. To work from the full repository instead, run
 
 ```bash
-git clone https://github.com/Himanshu-Sangshetti/managed-deep-agents-templates.git
-cd managed-deep-agents-templates/templates/sales-agent
+git clone https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents.git
+cd awesome-managed-deep-agents/templates/sales-agent
 ```
 
 From inside the agent folder, install its dependencies and create your local configuration.
