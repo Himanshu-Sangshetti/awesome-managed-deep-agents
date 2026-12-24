@@ -14,7 +14,7 @@ A ready-to-deploy [LangSmith Managed Agents](https://docs.langchain.com/langsmit
 Add these skills to Claude Code, Codex, OpenCode, Gemini CLI or Cursor (needs Node.js 22 or newer):
 
 ```bash
-npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/chief-of-staff
+npx skills add gyozahq/awesome-managed-deep-agents/templates/chief-of-staff
 ```
 
 Then ask, for example: "What did I promise people this week and not do yet?"
