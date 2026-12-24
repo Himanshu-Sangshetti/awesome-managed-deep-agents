@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/stargazers"><img src="https://img.shields.io/github/stars/Himanshu-Sangshetti/awesome-managed-deep-agents?style=flat&color=8b7cf6&labelColor=100e20" alt="GitHub stars"></a>
+  <a href="https://github.com/gyozahq/awesome-managed-deep-agents/stargazers"><img src="https://img.shields.io/github/stars/gyozahq/awesome-managed-deep-agents?style=flat&color=8b7cf6&labelColor=100e20" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b9b4d6?labelColor=100e20" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/works_with-Claude_Code_·_Codex_·_OpenCode_·_Gemini_CLI_·_Cursor-8b7cf6?labelColor=100e20" alt="Works with Claude Code, Codex, OpenCode, Gemini CLI and Cursor">
 </p>
@@ -31,32 +31,32 @@ Pick a template and paste its line into a terminal. It needs Node.js 22 or newer
 Prepare an account brief, draft a follow-up, review your pipeline, or get coaching on a call.
 
 ```bash
-npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/sales-agent
+npx skills add gyozahq/awesome-managed-deep-agents/templates/sales-agent
 ```
 
-Try: *"Prep me for a sales call with Linear tomorrow."* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/sales-agent.zip)
+Try: *"Prep me for a sales call with Linear tomorrow."* · [Download ZIP](https://github.com/gyozahq/awesome-managed-deep-agents/releases/latest/download/sales-agent.zip)
 
 ### <img src=".github/assets/icon-chief-of-staff.png" alt="" width="36" height="36" valign="middle">&nbsp; [Chief of Staff](templates/chief-of-staff)
 
 Triage your inbox, catch unanswered commitments, and decide which events are worth your time.
 
 ```bash
-npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/chief-of-staff
+npx skills add gyozahq/awesome-managed-deep-agents/templates/chief-of-staff
 ```
 
-Try: *"What did I promise people this week and not do yet?"* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/chief-of-staff.zip)
+Try: *"What did I promise people this week and not do yet?"* · [Download ZIP](https://github.com/gyozahq/awesome-managed-deep-agents/releases/latest/download/chief-of-staff.zip)
 
 ### <img src=".github/assets/icon-agent-ops.png" alt="" width="36" height="36" valign="middle">&nbsp; [Agent Ops](templates/agent-ops)
 
 Spot changes in failures, latency, cost, and feedback across LangSmith runs.
 
 ```bash
-npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents/templates/agent-ops
+npx skills add gyozahq/awesome-managed-deep-agents/templates/agent-ops
 ```
 
-Try: *"Check my agents' LangSmith traces for new failures this week."* · [Download ZIP](https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents/releases/latest/download/agent-ops.zip)
+Try: *"Check my agents' LangSmith traces for new failures this week."* · [Download ZIP](https://github.com/gyozahq/awesome-managed-deep-agents/releases/latest/download/agent-ops.zip)
 
-Or add every skill at once: `npx skills add Himanshu-Sangshetti/awesome-managed-deep-agents`
+Or add every skill at once: `npx skills add gyozahq/awesome-managed-deep-agents`
 
 ## Run it on LangSmith
 
@@ -70,7 +70,7 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/). The defau
 Download and unzip one agent above, then open its folder. To work from the full repository instead, run
 
 ```bash
-git clone https://github.com/Himanshu-Sangshetti/awesome-managed-deep-agents.git
+git clone https://github.com/gyozahq/awesome-managed-deep-agents.git
 cd awesome-managed-deep-agents/templates/sales-agent
 ```
 
